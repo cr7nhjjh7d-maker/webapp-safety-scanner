@@ -1,6 +1,6 @@
-/* Service Worker — 웹앱 안전·프라이버시 감별기 (같은 출처 정적 파일만 캐시, 외부 요청 없음) */
+/* Service Worker — 웹앱 안전·출시 검수기 (같은 출처 정적 파일만 캐시, 외부 요청 없음) */
 'use strict';
-var VERSION = 'wss-pwa-20261217a';
+var VERSION = 'wss-pwa-20261218a';
 var PRECACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './og-image.png'];
 
 self.addEventListener('install', function (e) {
