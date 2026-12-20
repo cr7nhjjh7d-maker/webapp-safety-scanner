@@ -2072,6 +2072,7 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
   var STR = {
     ko: {
       appName: '웹앱 안전·프라이버시 감별기',
+      docTitle: '웹앱 안전·출시 검수기',
       tagline: 'AI가 만든 코드, 1분 만에 위험 신호만 골라내기',
       tabsLabel: '기능 탭',
       segLabel: '입력 방식',
@@ -2241,6 +2242,7 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
     },
     en: {
       appName: 'Webapp Safety & Privacy Scanner',
+      docTitle: 'Webapp Safety & Launch Checker',
       tagline: 'AI-made code — find the risky parts in one minute',
       tabsLabel: 'Sections',
       segLabel: 'Input method',
@@ -2410,6 +2412,7 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
     },
     ja: {
       appName: 'ウェブアプリ安全・プライバシー鑑別器',
+      docTitle: 'ウェブアプリ安全・公開前チェッカー',
       tagline: 'AIが作ったコードの危険信号を1分で洗い出す',
       tabsLabel: 'メニュー',
       segLabel: '入力方法',
@@ -2579,6 +2582,7 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
     },
     zh: {
       appName: '网页应用安全·隐私鉴别器',
+      docTitle: 'Web应用安全与发布检查器',
       tagline: '一分钟筛出AI生成代码里的危险信号',
       tabsLabel: '功能区',
       segLabel: '输入方式',
@@ -3123,7 +3127,7 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
       s: { ko: '실제로 어디로 보내는지 보기', en: 'See what really goes where', ja: '実際どこへ送っているか見る', zh: '查看实际发往何处' }
     },
     {
-      url: 'https://web.dev/explore/security',
+      url: 'https://web.dev/explore/secure',
       l: { ko: 'web.dev 보안 가이드', en: 'web.dev security guide', ja: 'web.dev セキュリティガイド', zh: 'web.dev 安全指南' },
       s: { ko: '안전한 웹 앱 만드는 법', en: 'How to build a safer web app', ja: '安全なウェブアプリの作り方', zh: '如何构建更安全的网页应用' }
     }
@@ -6614,6 +6618,7 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
     if (D.LANGS.indexOf(lang) < 0) return;
     state.lang = lang;
     document.documentElement.lang = lang;
+    try { var __dt = (D.STR[state.lang] && D.STR[state.lang].docTitle) || D.STR.ko.docTitle; if (__dt) document.title = __dt; } catch (e) {}
     saveUI();
     applyStaticText();
     renderAll();
@@ -7363,6 +7368,7 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
     loadAll();
     document.documentElement.setAttribute('data-theme', state.theme);
     document.documentElement.lang = state.lang;
+    try { var __dt0 = (D.STR[state.lang] && D.STR[state.lang].docTitle) || D.STR.ko.docTitle; if (__dt0) document.title = __dt0; } catch (e) {}
     bind();
     applyStaticText();
     switchTab('scan');
