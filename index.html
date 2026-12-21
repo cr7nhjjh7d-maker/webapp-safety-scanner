@@ -9568,8 +9568,6 @@ window.PU_CFG={"app": "wss", "asOf": "2026-12-17", "hide": ["#langBtn", "#themeB
 
 </script>
 
-
-
 <!--VOICE-START-->
 <style id="vbStyle">
 /* ============================================================
@@ -10194,6 +10192,57 @@ window.PU_CFG={"app": "wss", "asOf": "2026-12-17", "hide": ["#langBtn", "#themeB
         en: ['result', 'copy result', 'docs', 'guide', 'reset all'],
         ja: ['結果', '結果をコピー', '書類', '案内', '全リセット'],
         zh: ['结果', '复制结果', '材料', '指南', '全部重置']
+      }
+    },
+    'parttime-pay-checker': {
+      mount: '#main', primary: ['#btnCalc'], copy: ['#btnCopy'],
+      reset: { steps: ['#btnReset', '#cfYes'] },
+      fields: [
+        { w: ['시급', '임금', 'wage', 'hourly', '時給', '时薪'], sel: '#f_wage' },
+        { w: ['하루', '1일', '일일', 'daily', 'perday', 'per day', '一日', '每天', '每日'], sel: '#f_daily' },
+        { w: ['주근무일', '근무일수', '주일수', 'days', 'daysaweek', '週日数', '每周天数'], sel: '#f_days' },
+        { w: ['연장근로', '연장', '초과근로', 'overtime', '残業', '加班'], sel: '#f_ot' },
+        { w: ['야간', 'night', '夜間', '夜间'], sel: '#f_night' },
+        { w: ['휴일근로', '휴일', 'holidaywork', '休日勤務', '休日工作', '节假日'], sel: '#f_holw' },
+        { w: ['식대', 'meal', '食事代', '餐费'], sel: '#f_meal' },
+        { w: ['기타수당', '수당', 'allowance', '手当', '津贴'], sel: '#f_other' },
+        { w: ['소득세', '세금', 'incometax', '所得税', '税金'], sel: '#f_tax' }
+      ],
+      syn: [
+        { w: ['계산', '급여계산', 'calc', 'calculate', '計算', '计算'], sel: '.tab[data-tab="calc"]' },
+        { w: ['비교', 'compare', '比較', '比较'], sel: '.tab[data-tab="compare"]' },
+        { w: ['확인', '체크', '체크리스트', 'check', 'checklist', '確認', 'チェック', '清单', '确认'], sel: '.tab[data-tab="check"]' },
+        { w: ['기준', '안내', 'guide', 'reference', '基準', '案内', '标准', '指南'], sel: '.tab[data-tab="guide"]' }
+      ],
+      ex: {
+        ko: ['결과 확인하기', '비교', '체크리스트', '기준', '시급 10320', '전체 초기화'],
+        en: ['see result', 'compare', 'checklist', 'guide', 'wage 10320', 'reset all'],
+        ja: ['結果を見る', '比較', 'チェックリスト', '基準', '時給 10320', '全リセット'],
+        zh: ['查看结果', '比较', '清单', '标准', '时薪 10320', '全部重置']
+      }
+    },
+    'moveout-deposit-guard': {
+      mount: '#main', primary: ['#btnCalc'], copy: ['#btnCopy'],
+      reset: { steps: ['#btnReset', '#cfYes'] },
+      fields: [
+        { w: ['거주기간', '거주개월', '개월', 'months', 'month', '居住期間', '居住月数', '月数'], sel: '#f_months' },
+        { w: ['보증금', 'deposit', '敷金', '保証金', '押金'], sel: '#f_deposit' },
+        { w: ['미반환', '보류금액', '공제금액', 'blocked', 'withheld', '未返還', '未返还', '控除額'], sel: '#f_blocked' },
+        { w: ['지연일수', '지연일', '연체일', 'overduedays', 'overdue', '延滞日数', '逾期天数'], sel: '#f_overdueDays' },
+        { w: ['장기수선충당금', '장기수선', '충당금', 'reserve', '積立金', '长期修缮基金', '修繕積立金'], sel: '#f_reserveMonthly' },
+        { w: ['관리비', 'mgmt', 'maintenance', '管理費', '物业费'], sel: '#f_mgmt' }
+      ],
+      syn: [
+        { w: ['정산', '원상복구', '계산', 'calc', 'settlement', '精算', '原状回復', '结算', '原状恢复'], sel: '.tab[data-tab="calc"]' },
+        { w: ['추가정산', '공과금', '장기수선', '지연이자', 'extra', 'utilities', '公共料金', '公用事业费', '附加结算'], sel: '.tab[data-tab="extra"]' },
+        { w: ['대응', '내용증명', '메시지', '증거', '체크리스트', 'act', 'respond', 'certmail', 'message', '対応', '内容証明', '应对', '催告函'], sel: '.tab[data-tab="act"]' },
+        { w: ['기준', '안내', '공식', 'guide', 'reference', '基準', '指南'], sel: '.tab[data-tab="guide"]' }
+      ],
+      ex: {
+        ko: ['정산 결과 보기', '추가 정산', '내용증명', '기준', '보증금 10000000', '전체 초기화'],
+        en: ['see result', 'extras', 'certified letter', 'basics', 'deposit 10000000', 'reset all'],
+        ja: ['精算結果を見る', '追加精算', '内容証明', '基準', '保証金 10000000', '全リセット'],
+        zh: ['查看结算结果', '附加结算', '催告函', '基准', '押金 10000000', '全部重置']
       }
     },
     'used-trade-guard': {

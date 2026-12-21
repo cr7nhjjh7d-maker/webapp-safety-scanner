@@ -50,7 +50,7 @@ AI로 만든 웹앱·코드(HTML/JS)를 붙여넣거나 파일로 올려서, **�
 - OWASP Top 10 — https://owasp.org/www-project-top-ten/
 - MDN 웹 보안 — https://developer.mozilla.org/ko/docs/Web/Security
 - 브라우저 네트워크 화면 — https://developer.chrome.com/docs/devtools/network/
-- web.dev 보안 가이드 — https://web.dev/explore/security
+- web.dev 보안 가이드 — https://web.dev/explore/secure
 
 ## 라이선스
 
